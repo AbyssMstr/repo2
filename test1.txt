@@ -1,0 +1,10 @@
+ Volume in drive C has no label.
+ Volume Serial Number is 1064-99D1
+
+ Directory of C:\Users\jorda\OneDrive\Desktop\MyProject
+
+04/23/2026  04:43 PM    <DIR>          .
+04/23/2026  04:41 PM    <DIR>          ..
+04/23/2026  04:43 PM                 0 test1.txt
+               1 File(s)              0 bytes
+               2 Dir(s)  76,947,705,856 bytes free
